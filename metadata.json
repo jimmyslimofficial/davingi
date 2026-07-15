@@ -1,0 +1,6 @@
+{
+  "name": "DaVinci Resolve Edit Automator",
+  "description": "Automate DaVinci Resolve Studio timelines. Recreate TikTok edit styles by receiving an edit theme, analyzing the cut rhythm, recommending aesthetic video clips, selecting custom music, and exporting fully automated DaVinci Resolve Python scripting code or FCP 7 XML timelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
